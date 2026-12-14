@@ -1,0 +1,20 @@
+{
+  "name": "@smqr/core",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Vendored copy of @smqr/core from smqr-api/packages/smqr. Do not edit here: change it in smqr-api, then run npm run sync-smqr.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "react-native": "dist/index.js",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "react-native": "./dist/index.js",
+      "default": "./dist/index.js"
+    }
+  },
+  "dependencies": {
+    "@noble/curves": "^2.5.0"
+  }
+}
